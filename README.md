@@ -121,36 +121,6 @@ Catatan tuning:
 | Robot bergetar kuat | Nilai PID terlalu agresif atau mekanik tidak kokoh | Kurangi parameter PID tertentu dan pastikan chassis serta sensor terpasang kuat |
 | Serial Monitor tidak menampilkan data | Baud rate salah atau board belum berjalan | Gunakan baud rate `115200` dan reset board |
 
-## Struktur Repository
-
-```text
-.
-|-- PROGRAM_TERBARU.ino
-`-- README.md
-```
-
-## Upload ke GitHub
-
-Jika folder project belum menjadi repository Git, jalankan perintah berikut dari folder project:
-
-```bash
-git init
-git add PROGRAM_TERBARU.ino README.md
-git commit -m "Add self balancing robot project"
-git branch -M main
-git remote add origin https://github.com/username/nama-repository.git
-git push -u origin main
-```
-
-Ganti `username` dan `nama-repository` sesuai akun serta repository GitHub yang digunakan.
-
-Jika menggunakan GitHub Desktop:
-
-1. Pilih menu `File` > `Add Local Repository`.
-2. Pilih folder project ini.
-3. Buat repository jika diminta.
-4. Commit file `PROGRAM_TERBARU.ino` dan `README.md`.
-5. Publish repository ke GitHub.
 
 ## Catatan Pengembangan
 
@@ -161,4 +131,4 @@ Jika menggunakan GitHub Desktop:
 
 ## Lisensi
 
-Belum ada lisensi khusus yang ditambahkan pada repository ini. Tambahkan file lisensi jika project akan dibagikan dengan aturan penggunaan tertentu.
+
